@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: stock-manager-backend
+Version: 0.1.0
+Summary: Tutorial-friendly FastAPI backend for a stock management system.
+Requires-Python: >=3.11
+Requires-Dist: alembic<2.0,>=1.13
+Requires-Dist: email-validator<3.0,>=2.2
+Requires-Dist: fastapi<1.0,>=0.116
+Requires-Dist: passlib[bcrypt]<2.0,>=1.7
+Requires-Dist: psycopg[binary]<4.0,>=3.2
+Requires-Dist: pydantic-settings<3.0,>=2.4
+Requires-Dist: python-jose[cryptography]<4.0,>=3.3
+Requires-Dist: sqlalchemy<3.0,>=2.0
+Requires-Dist: uvicorn[standard]<1.0,>=0.30
+Provides-Extra: dev
+Requires-Dist: httpx<1.0,>=0.28; extra == "dev"
+Requires-Dist: pytest<9.0,>=8.3; extra == "dev"
